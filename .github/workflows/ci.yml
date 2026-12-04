@@ -55,3 +55,9 @@ jobs:
       - name: Upload coverage to Codecov
         if: matrix.python-version == '3.13'
         uses: codecov/codecov-action@v5
+        with:
+          use_oidc: true
+          files: ./coverage.xml
+          flags: backend
+          fail_ci_if_error: true
+
