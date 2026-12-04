@@ -32,3 +32,15 @@ jobs:
       - name: ty
         run: uv run ty check fastadmin
 
+  test:
+    name: Tests (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
+    env:
+      ADMIN_USER_MODEL: User
+      ADMIN_USER_MODEL_USERNAME_FIELD: username
+      ADMIN_SECRET_KEY: secret_key
+    steps:
