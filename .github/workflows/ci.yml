@@ -61,3 +61,14 @@ jobs:
           flags: backend
           fail_ci_if_error: true
 
+  install-matrix:
+    # Every documented `pip install fastadmin[...]` combination must install
+    # and import on its own (no dev deps, no other extras).
+    name: Install (${{ matrix.extras }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        extras:
+          - "fastapi,django"
+          - "fastapi,tortoise-orm"
