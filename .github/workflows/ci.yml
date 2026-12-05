@@ -114,3 +114,5 @@ jobs:
         with:
           use_oidc: true
           files: ./frontend/coverage/lcov.info
+          flags: frontend
+          fail_ci_if_error: true
