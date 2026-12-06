@@ -4,3 +4,8 @@ name: Release
 # Trigger by pushing a tag like `v0.5.0`.
 # The frontend build output (fastadmin/static) is committed to the repo,
 # so no Node.js toolchain is needed here.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
