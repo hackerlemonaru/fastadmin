@@ -45,3 +45,17 @@ All notable changes to FastAdmin are documented in this file.
   password value that matches the stored one, so third-party clients that echo
   the hash are also safe. Passwords are changed only via the change-password
   endpoint / modal.
+
+## 0.9.0
+
+### Features
+
+- **Column labels**: new `list_display_labels` ModelAdmin attribute
+  (`{"field": "Header"}`) overrides or translates auto-generated list-page
+  column titles. Sorting, filtering and data binding stay keyed by the field
+  name.
+- **Actions without selection**: `@action(requires_selection=False)` enables
+  the Apply button without selecting rows; the action receives an empty `ids`
+  list and should treat it as "all objects".
+
+### Frontend
