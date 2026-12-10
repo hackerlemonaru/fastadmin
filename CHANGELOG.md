@@ -27,3 +27,8 @@ All notable changes to FastAdmin are documented in this file.
   radii. The configured `primary_color` remains the accent everywhere.
 - **antd deprecations fixed**: `Collapse expandIconPosition` →
   `expandIconPlacement`, `Transfer listStyle` → `styles.section`,
+  `Descriptions.Item` JSX children / `contentStyle` → the `items` API with
+  `styles.content`.
+- **i18next is now registered via `initReactI18next`** so components resolve
+  translations (with interpolation) even outside an explicit
+  `I18nextProvider`.
