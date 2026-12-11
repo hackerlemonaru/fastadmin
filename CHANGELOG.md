@@ -95,3 +95,15 @@ addition is the backward-compatible `has_action_permission` model-admin hook.
 - **SQLAlchemy**: `get_model_pk_name` resolves non-autoincrement primary keys
   (UUID/string) instead of falling back to `"id"`; `contains`/`icontains`
   filters cast to text so they work on integer columns; the primary key is
+  excluded from `required`; and the generated primary key is read before commit
+  so create/update is safe under the default `expire_on_commit=True`.
+- **Tortoise / Django / Yara**: a falsy database default (`0`/`False`/`""`) no
+  longer marks a field as required, and the primary key is excluded from
+  `required`. Tortoise enum options now emit the scalar value, and Django choice
+  options no longer swap the stored value with the human-readable label.
+- **Serialization**: a field listed in both `exclude` and `list_display` now
+  stays excluded from API responses.
+- **Validation**: malformed date/datetime values, empty-condition filters
+  (`field__`), unsupported or null export formats, and malformed request bodies
+  on the Django integration now return HTTP 422 instead of an unhandled 500.
+- **Settings**: `ADMIN_QUERY_MAX_LIMIT` and `ADMIN_SESSION_EXPIRED_AT` fall back
