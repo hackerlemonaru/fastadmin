@@ -150,3 +150,10 @@ Bug-fix release from a full-source audit of `main`. No public API changes.
   errors are returned as JSON `{"detail": ...}` matching the Django/FastAPI
   integrations instead of HTML error pages.
 - **Filtering**: the literal strings `"true"`, `"false"`, and `"null"` are no
+  longer coerced to `bool`/`None` on text fields, so a text column can be
+  filtered for those exact values.
+- **Frontend**: fix a form-save crash when a JSON field value is an object with a
+  `date` key; stop corrupting text fields whose content looks like a date/time;
+  render stored `CheckboxGroup` selections correctly; surface errors from
+  dashboard action run/refresh; and use the react-query v5 `invalidateQueries`
+  signature to avoid over-invalidating unrelated queries.
