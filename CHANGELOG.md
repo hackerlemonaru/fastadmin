@@ -177,3 +177,12 @@ Bug-fix release from a full-source audit of `main`. No public API changes.
 
 ## 0.6.0
 
+Security hardening release. No changes to the documented public API, but
+several defaults are now stricter — review the notes below before upgrading.
+
+- **Server-side permission enforcement**: `add`/`change`/`delete`/`export` now
+  enforce the matching `has_*_permission` hook (previously UI-only), and
+  `change_password` requires `has_change_permission` to change another user's
+  password (fixes an account-takeover path).
+- **Mass-assignment protection**: form saves only write fields allowed by
+  `fields`/`exclude`/`readonly_fields`, so a crafted payload can no longer set
