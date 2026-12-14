@@ -77,3 +77,17 @@ jobs:
           - "fastapi,yara-orm"
           - "django"
           - "django,pony"
+          - "flask,sqlalchemy"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - name: Build the wheel
+        run: uv build
+      - name: Install from the wheel and import
+        run: |
+          uv venv /tmp/venv-extras
+          uv pip install --python /tmp/venv-extras "$(ls dist/*.whl)[${{ matrix.extras }}]"
+          /tmp/venv-extras/bin/python -c "import fastadmin; print('ok: ${{ matrix.extras }}')"
+
