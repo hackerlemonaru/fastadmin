@@ -74,3 +74,16 @@ jobs:
           - "fastapi,tortoise-orm"
           - "fastapi,pony"
           - "fastapi,sqlalchemy"
+          - "fastapi,yara-orm"
+          - "django"
+          - "django,pony"
+          - "flask,sqlalchemy"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - name: Build the wheel
+        run: uv build
+      - name: Install from the wheel and import
+        run: |
