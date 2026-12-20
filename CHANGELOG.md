@@ -126,3 +126,15 @@ Bug-fix follow-up to the 0.8.1 audit. No public API changes.
 - **Flask**: `HTTPException`s with an attached response (`abort(Response(...))`)
   are passed through unchanged, error headers (`Allow`, `WWW-Authenticate`,
   `Retry-After`, ...) are preserved on JSON error responses, and unhandled
+  errors are logged with their traceback.
+- **Filtering**: `IS NULL` is expressible again on text columns via
+  `field__exact=null` (substring lookups keep the literal string `"null"`).
+- **Frontend**: stop corrupting text fields whose content is the literal word
+  `"true"`/`"false"` on the change form (booleans are now only coerced for
+  boolean widgets), stop shape-based date detection for fields known to have
+  no date widget, and pass the model configuration directly to
+  `transformDataFromServer` so every call site gets the safe behavior.
+
+## 0.8.1
+
+Bug-fix release from a full-source audit of `main`. No public API changes.
