@@ -65,3 +65,10 @@ All notable changes to FastAdmin are documented in this file.
   the header background), larger continuous corner radii, softer diffuse
   shadows, `#f5f5f7`/`#161617` layout backgrounds, tighter letter spacing and
   transparent table headers. The rich-text editor accent follows
+  `primary_color` instead of a hardcoded teal.
+- **Dependencies**: antd 6.5.1, i18next 26, react-i18next 17, vite 8, jsdom 29,
+  TypeScript 6.0, vitest 4.1.10, eslint 10.7; `quill-delta` added to satisfy a
+  peer dependency and `baseUrl` removed from `tsconfig.json` (deprecated in
+  TypeScript 6).
+
+## 0.8.3
