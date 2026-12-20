@@ -72,3 +72,13 @@ All notable changes to FastAdmin are documented in this file.
   TypeScript 6).
 
 ## 0.8.3
+
+Correctness and security fixes from a full-codebase review. The only public API
+addition is the backward-compatible `has_action_permission` model-admin hook.
+
+### Security
+
+- **Actions**: the `action` endpoint now enforces permissions server-side via a
+  new `has_action_permission` hook (defaults to `has_change_permission`), so a
+  read-only admin can no longer run a registered bulk action. Override the hook
+  to allow a read-only user to run a specific non-mutating action.
