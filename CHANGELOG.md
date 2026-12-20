@@ -21,3 +21,17 @@ All notable changes to FastAdmin are documented in this file.
 
 ### Frontend
 
+- **Apple-like design polish**: transparent macOS-style sidebar, frosted-glass
+  dropdowns/popovers/pickers, blurred modal backdrop, overlay scrollbars,
+  accent-tinted text selection, subtle table row hover and refined button
+  radii. The configured `primary_color` remains the accent everywhere.
+- **antd deprecations fixed**: `Collapse expandIconPosition` →
+  `expandIconPlacement`, `Transfer listStyle` → `styles.section`,
+  `Descriptions.Item` JSX children / `contentStyle` → the `items` API with
+  `styles.content`.
+- **i18next is now registered via `initReactI18next`** so components resolve
+  translations (with interpolation) even outside an explicit
+  `I18nextProvider`.
+
+## 0.9.1
+
