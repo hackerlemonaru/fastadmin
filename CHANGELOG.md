@@ -94,3 +94,9 @@ addition is the backward-compatible `has_action_permission` model-admin hook.
   save (update vs insert) or is rejected as unauthenticated.
 - **SQLAlchemy**: `get_model_pk_name` resolves non-autoincrement primary keys
   (UUID/string) instead of falling back to `"id"`; `contains`/`icontains`
+  filters cast to text so they work on integer columns; the primary key is
+  excluded from `required`; and the generated primary key is read before commit
+  so create/update is safe under the default `expire_on_commit=True`.
+- **Tortoise / Django / Yara**: a falsy database default (`0`/`False`/`""`) no
+  longer marks a field as required, and the primary key is excluded from
+  `required`. Tortoise enum options now emit the scalar value, and Django choice
