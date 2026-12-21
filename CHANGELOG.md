@@ -138,3 +138,8 @@ Bug-fix follow-up to the 0.8.1 audit. No public API changes.
 ## 0.8.1
 
 Bug-fix release from a full-source audit of `main`. No public API changes.
+
+- **Pony ORM**: fix list-view search crashing (HTTP 500) for models whose
+  primary key is not named `id`, and fix multi-field ordering with mixed
+  ascending/descending fields silently sorting by the wrong priority.
+- **SQLAlchemy**: filtering a list by a many-to-many (or other relationship)
