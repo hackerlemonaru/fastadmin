@@ -175,3 +175,10 @@ Bug-fix release from a full-source audit of `main`. No public API changes.
 - Add a refresh button to the widget action results (toolbar and expand modal)
   so results can be re-run in place without losing scroll position (#132).
 
+## 0.6.0
+
+Security hardening release. No changes to the documented public API, but
+several defaults are now stricter — review the notes below before upgrading.
+
+- **Server-side permission enforcement**: `add`/`change`/`delete`/`export` now
+  enforce the matching `has_*_permission` hook (previously UI-only), and
