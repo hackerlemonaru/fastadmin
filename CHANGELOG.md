@@ -160,3 +160,11 @@ Bug-fix release from a full-source audit of `main`. No public API changes.
 - Correct the `sortable_by` docstring to match actual behavior.
 
 ## 0.8.0
+
+- Add a `register_encoder(type_, encoder)` hook to control how a type is
+  serialized in every admin API response (e.g. a custom datetime format, an
+  `Enum`'s label, or a domain value object). Custom encoders take precedence over
+  the built-in `datetime`/`UUID`/`Decimal` handling (#136).
+
+## 0.7.0
+
