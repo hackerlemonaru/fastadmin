@@ -182,3 +182,14 @@ several defaults are now stricter — review the notes below before upgrading.
 
 - **Server-side permission enforcement**: `add`/`change`/`delete`/`export` now
   enforce the matching `has_*_permission` hook (previously UI-only), and
+  `change_password` requires `has_change_permission` to change another user's
+  password (fixes an account-takeover path).
+- **Mass-assignment protection**: form saves only write fields allowed by
+  `fields`/`exclude`/`readonly_fields`, so a crafted payload can no longer set
+  hidden or read-only columns (e.g. `is_superuser`). Passwords are hashed via
+  `change_password` on edit as well as create.
+- **Injection fixes**: Pony ORM filters/search are parameterized (were built
+  from f-strings); SQLAlchemy ordering uses column expressions instead of raw
+  `text()`, and LIKE/ILIKE wildcards in filter/search values are escaped.
+- **Filter allowlist & lookups**: filters are validated against `list_filter`
+  (when set) and restricted to a fixed set of lookups, blocking relation-
