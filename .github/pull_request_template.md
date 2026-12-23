@@ -9,8 +9,3 @@
 
 ### Are there any open tasks or blockers?
 
-<!-- Are all tasks for the referenced ticket done? Any remaining issues or comments? -->
-
-<!-- ### Optional: Next steps -->
-
-<!-- If there are open tasks or blockers, what are the suggested next steps or follow-ups? -->
