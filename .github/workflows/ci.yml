@@ -68,3 +68,12 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
+      matrix:
+        extras:
+          - "fastapi,django"
+          - "fastapi,tortoise-orm"
+          - "fastapi,pony"
+          - "fastapi,sqlalchemy"
+          - "fastapi,yara-orm"
+          - "django"
+          - "django,pony"
