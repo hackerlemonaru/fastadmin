@@ -24,3 +24,9 @@ jobs:
       - name: Build sdist and wheel
         run: uv build
       - name: Publish
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist
+          password: ${{ secrets.PYPI_TOKEN }}
+          # Don't fail a re-run/re-tag when a version is already on PyPI.
+          skip-existing: true
