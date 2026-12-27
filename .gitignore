@@ -120,3 +120,14 @@ venv.bak/
 .spyproject
 
 # Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ruff
