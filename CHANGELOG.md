@@ -42,3 +42,16 @@ All notable changes to FastAdmin are documented in this file.
   hash in the read-only password field and echoed it back on Save, and the
   save hook hashed it again. The frontend now excludes `PasswordInput` fields
   from the change payload, and the backend additionally drops a submitted
+  password value that matches the stored one, so third-party clients that echo
+  the hash are also safe. Passwords are changed only via the change-password
+  endpoint / modal.
+
+## 0.9.0
+
+### Features
+
+- **Column labels**: new `list_display_labels` ModelAdmin attribute
+  (`{"field": "Header"}`) overrides or translates auto-generated list-page
+  column titles. Sorting, filtering and data binding stay keyed by the field
+  name.
+- **Actions without selection**: `@action(requires_selection=False)` enables
