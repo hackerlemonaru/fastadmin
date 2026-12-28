@@ -80,3 +80,8 @@ addition is the backward-compatible `has_action_permission` model-admin hook.
 
 - **Actions**: the `action` endpoint now enforces permissions server-side via a
   new `has_action_permission` hook (defaults to `has_change_permission`), so a
+  read-only admin can no longer run a registered bulk action. Override the hook
+  to allow a read-only user to run a specific non-mutating action.
+- **Passwords**: editing a user with an empty password field no longer
+  overwrites the stored hash with a hash of the empty string.
+- **JWT**: signing and verifying are refused when `ADMIN_SECRET_KEY` is unset or
