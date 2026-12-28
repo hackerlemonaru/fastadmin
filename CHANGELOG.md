@@ -16,3 +16,14 @@ All notable changes to FastAdmin are documented in this file.
   settings menu; the choice is persisted in the browser and also switches the
   Ant Design and dayjs locales (dates, pagination, pickers).
 - **Theme modes**: the header settings menu now offers Light, Dark and System
+  themes. System (the default) follows the OS appearance live via
+  `prefers-color-scheme`.
+
+### Frontend
+
+- **Apple-like design polish**: transparent macOS-style sidebar, frosted-glass
+  dropdowns/popovers/pickers, blurred modal backdrop, overlay scrollbars,
+  accent-tinted text selection, subtle table row hover and refined button
+  radii. The configured `primary_color` remains the accent everywhere.
+- **antd deprecations fixed**: `Collapse expandIconPosition` →
+  `expandIconPlacement`, `Transfer listStyle` → `styles.section`,
