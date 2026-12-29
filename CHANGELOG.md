@@ -108,3 +108,11 @@ addition is the backward-compatible `has_action_permission` model-admin hook.
   on the Django integration now return HTTP 422 instead of an unhandled 500.
 - **Settings**: `ADMIN_QUERY_MAX_LIMIT` and `ADMIN_SESSION_EXPIRED_AT` fall back
   to their defaults on a blank or non-numeric value instead of crashing the
+  package at import.
+
+## 0.8.2
+
+Bug-fix follow-up to the 0.8.1 audit. No public API changes.
+
+- **SQLAlchemy**: relationship (m2m) filter values are coerced to `int` for
+  integer primary keys (previously raised HTTP 500 on strictly typed drivers
