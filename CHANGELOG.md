@@ -149,3 +149,8 @@ Bug-fix release from a full-source audit of `main`. No public API changes.
   message (previously sent as HTTP 200 and leaked the exception text), and API
   errors are returned as JSON `{"detail": ...}` matching the Django/FastAPI
   integrations instead of HTML error pages.
+- **Filtering**: the literal strings `"true"`, `"false"`, and `"null"` are no
+  longer coerced to `bool`/`None` on text fields, so a text column can be
+  filtered for those exact values.
+- **Frontend**: fix a form-save crash when a JSON field value is an object with a
+  `date` key; stop corrupting text fields whose content looks like a date/time;
