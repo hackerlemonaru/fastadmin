@@ -154,3 +154,15 @@ Bug-fix release from a full-source audit of `main`. No public API changes.
   filtered for those exact values.
 - **Frontend**: fix a form-save crash when a JSON field value is an object with a
   `date` key; stop corrupting text fields whose content looks like a date/time;
+  render stored `CheckboxGroup` selections correctly; surface errors from
+  dashboard action run/refresh; and use the react-query v5 `invalidateQueries`
+  signature to avoid over-invalidating unrelated queries.
+- Correct the `sortable_by` docstring to match actual behavior.
+
+## 0.8.0
+
+- Add a `register_encoder(type_, encoder)` hook to control how a type is
+  serialized in every admin API response (e.g. a custom datetime format, an
+  `Enum`'s label, or a domain value object). Custom encoders take precedence over
+  the built-in `datetime`/`UUID`/`Decimal` handling (#136).
+
