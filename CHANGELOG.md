@@ -206,3 +206,8 @@ several defaults are now stricter — review the notes below before upgrading.
   `javascript:`/`data:` URIs.
 
 Upgrade note: for local HTTP development set `ADMIN_SESSION_COOKIE_SECURE=false`,
+and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
+
+## 0.5.0
+
+- Restructure the project tooling: PEP 621 `pyproject.toml` with the `uv_build` backend and a committed `uv.lock` (poetry removed).
