@@ -171,3 +171,16 @@ Bug-fix release from a full-source audit of `main`. No public API changes.
 - Add support for [Yara ORM](https://github.com/vsdudakov/yara-orm) — a fast,
   async Python ORM with a Rust engine. New `YaraOrmModelAdmin` /
   `YaraOrmInlineModelAdmin` admin classes and a `fastadmin[yara-orm]` extra, with
+  a runnable FastAPI example (`examples/fastapi_yaraorm`).
+- Add a refresh button to the widget action results (toolbar and expand modal)
+  so results can be re-run in place without losing scroll position (#132).
+
+## 0.6.0
+
+Security hardening release. No changes to the documented public API, but
+several defaults are now stricter — review the notes below before upgrading.
+
+- **Server-side permission enforcement**: `add`/`change`/`delete`/`export` now
+  enforce the matching `has_*_permission` hook (previously UI-only), and
+  `change_password` requires `has_change_permission` to change another user's
+  password (fixes an account-takeover path).
