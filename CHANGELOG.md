@@ -216,3 +216,15 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 - Add a root `CHANGELOG.md`; rename `LICENSE` to `LICENSE.md`; rewrite `README.md`.
 - Rework GitHub workflows: split CI (lint, backend test matrix, frontend, per-extras install checks) and add docs deploy and tag-driven PyPI release workflows.
 - Upgrade all backend and frontend dependencies (latest minors; antd 6.5, eslint 10.6, vitest 4.1).
+- No changes to the public FastAdmin API.
+
+## 0.4.9
+
+- Add `obj` parameter to `upload_file` method.
+- Add `get_file_url` method to model admin.
+
+## 0.4.8
+
+- Add toolbar actions to widget action results.
+- Add table view to widget action results.
+- Add JSON view to widget action results.
