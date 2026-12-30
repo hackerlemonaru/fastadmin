@@ -194,3 +194,15 @@ several defaults are now stricter — review the notes below before upgrading.
 - **Filter allowlist & lookups**: filters are validated against `list_filter`
   (when set) and restricted to a fixed set of lookups, blocking relation-
   spanning/regex oracles over hidden columns.
+- **CSV export injection**: exported cells starting with `=`, `+`, `-` or `@`
+  are neutralized; CSV and JSON exports now emit the same columns.
+- **Cookies & DoS**: the session cookie is now `Secure` + `SameSite=Lax` by
+  default (configurable), list/export `limit` is capped by
+  `ADMIN_QUERY_MAX_LIMIT`, and internal error details are no longer returned to
+  clients.
+- **New settings**: `ADMIN_SESSION_COOKIE_SECURE`, `ADMIN_SESSION_COOKIE_SAMESITE`,
+  `ADMIN_QUERY_MAX_LIMIT`. `ADMIN_SESSION_EXPIRED_AT` is now coerced to `int`.
+- **Frontend**: file/image upload links and `view_on_site` reject
+  `javascript:`/`data:` URIs.
+
+Upgrade note: for local HTTP development set `ADMIN_SESSION_COOKIE_SECURE=false`,
