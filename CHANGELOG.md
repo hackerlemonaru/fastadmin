@@ -211,3 +211,8 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 ## 0.5.0
 
 - Restructure the project tooling: PEP 621 `pyproject.toml` with the `uv_build` backend and a committed `uv.lock` (poetry removed).
+- Replace black/isort/mypy with `ruff check`, `ruff format` and `ty`.
+- Replace the custom HTML documentation with an MkDocs Material site deployed to GitHub Pages: <https://vsdudakov.github.io/fastadmin/>.
+- Add a root `CHANGELOG.md`; rename `LICENSE` to `LICENSE.md`; rewrite `README.md`.
+- Rework GitHub workflows: split CI (lint, backend test matrix, frontend, per-extras install checks) and add docs deploy and tag-driven PyPI release workflows.
+- Upgrade all backend and frontend dependencies (latest minors; antd 6.5, eslint 10.6, vitest 4.1).
