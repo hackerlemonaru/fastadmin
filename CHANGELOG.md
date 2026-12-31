@@ -278,3 +278,15 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 
 ## 0.3.11
 
+- Fix API service errors.
+
+## 0.3.10
+
+- Fix file download issue for actions.
+
+## 0.3.9
+
+- Add response types for actions.
+- Fix Decimal fields handling.
+
+## 0.3.8
