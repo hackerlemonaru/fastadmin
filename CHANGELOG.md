@@ -264,3 +264,17 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 ## 0.4.2
 
 - Replace `DashboardWidgetAdmin` with `widget_action` decorator (no backward compatibility).
+- Fix mobile view.
+
+## 0.4.1
+
+- Fix upload file functionality. Fix examples.
+
+## 0.4.0
+
+- Add new upload file functionality (without backward compatibility). See documentation for details.
+- Add example for Flask with SQLAlchemy.
+- Removed `ADMIN_DISABLE_CROP_IMAGE` setting. Use `disableCropImage` prop in UploadImage widget instead.
+
+## 0.3.11
+
