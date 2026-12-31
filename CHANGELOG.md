@@ -241,3 +241,13 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 - Add `max_height` to widget action props.
 - Add highlight search results to widget action results.
 - Add copy to clipboard to widget action results.
+- Add expand results modal to widget action results.
+- Add `menu_section` to model admins.
+
+## 0.4.5
+
+- Add `parent` argument to widget action props.
+- Add wraps to decorator to keep the original function name and docstring.
+- Add `pre_generate_models_schema` method to ModelAdmin to pre-generate models schema.
+- Fix examples.
+
