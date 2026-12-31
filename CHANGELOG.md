@@ -290,3 +290,10 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 - Fix Decimal fields handling.
 
 ## 0.3.8
+
+- Fix inline add/change issue.
+- Fix inline filter reset issue.
+
+## 0.3.7
+
+- Fix filter reset issue.
