@@ -251,3 +251,16 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 - Add `pre_generate_models_schema` method to ModelAdmin to pre-generate models schema.
 - Fix examples.
 
+## 0.4.4
+
+- Replace helmet to update title and description.
+- Improve frontend coverage.
+
+## 0.4.3
+
+- Add `series` field to widget action props. Fix examples.
+- Add search by actions.
+
+## 0.4.2
+
+- Replace `DashboardWidgetAdmin` with `widget_action` decorator (no backward compatibility).
