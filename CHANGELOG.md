@@ -370,3 +370,18 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 - Make permission functions awaitable. Bump frontend and backend packages.
 
 ## 0.2.13
+
+- Fix edit page frontend issue for Date field.
+
+## 0.2.12
+
+- Remove python-dotenv dependency. Bump Django. Add Django example.
+
+## 0.2.11
+
+- Fix examples. Fix Pony ORM (delete, update M2M). Allow sorting by custom columns. Fix `list_display` ordering.
+
+## 0.2.10
+
+- Fix empty M2M issue. Optimize unit tests. Fix Pony ORM. Optimize Tortoise ORM search.
+
