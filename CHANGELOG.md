@@ -320,3 +320,12 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 - Fix `DetachedInstanceError` when session is closed after commit.
 - Fix list display widths.
 - Fix Flask issues.
+
+## 0.3.2
+
+- Add `formfield_overrides` example. Add `label` and `help` props.
+
+## 0.3.1
+
+- Fix SQLAlchemy required fields. Fix CI.
+
