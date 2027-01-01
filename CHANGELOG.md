@@ -355,3 +355,18 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 
 ## 0.2.17
 
+- Fix FK handling for SQLAlchemy with PostgreSQL (convert str to int).
+
+## 0.2.16
+
+- Add `ADMIN_DISABLE_CROP_IMAGE` setting to configure image cropping on upload.
+
+## 0.2.15
+
+- Fix password logic for user model.
+
+## 0.2.14
+
+- Make permission functions awaitable. Bump frontend and backend packages.
+
+## 0.2.13
