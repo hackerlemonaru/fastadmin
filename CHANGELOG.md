@@ -297,3 +297,11 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 ## 0.3.7
 
 - Fix filter reset issue.
+- Fix date/time handling in transform helpers.
+- Fix examples.
+- Fix JSON textarea handling.
+
+## 0.3.6
+
+- Fix datetime/time handling in transform helpers.
+- Revert `get_orm_list` method to original implementation. We can use `list_select_related` and `search_fields` for `prefetch_related_fields` and `additional_search_fields`.
