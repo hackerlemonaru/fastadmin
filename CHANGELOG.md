@@ -394,3 +394,17 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 - Fix SQLAlchemy delete functionality. Add more examples.
 
 ## 0.2.7
+
+- Fix helper functions. Add regex support.
+
+## 0.2.6
+
+- Add edit button for async select.
+
+## 0.2.5
+
+- Fix async select in inlines.
+
+## 0.2.4
+
+- Fix dashboard widgets and auto-register inlines.
