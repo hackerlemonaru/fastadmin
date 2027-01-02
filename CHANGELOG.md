@@ -408,3 +408,11 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 ## 0.2.4
 
 - Fix dashboard widgets and auto-register inlines.
+
+## 0.2.3
+
+- Fix filter issue on list views. Remove Jinja from dependencies.
+
+## 0.2.2
+
+- Fix datetime-related bugs.
