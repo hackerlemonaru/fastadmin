@@ -416,3 +416,10 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 ## 0.2.2
 
 - Fix datetime-related bugs.
+
+## 0.2.1
+
+- Update packages. Fix linters and tests in Vite frontend. Remove Pydantic from dependencies.
+
+## 0.2.0
+
