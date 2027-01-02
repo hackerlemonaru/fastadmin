@@ -423,3 +423,4 @@ and set `list_filter`/`fields` where you relied on filtering arbitrary columns.
 
 ## 0.2.0
 
+- Update packages. Use Vite instead of deprecated react-scripts.
